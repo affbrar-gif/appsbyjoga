@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glow – Beauty deals from Australian stores</title>
+<meta name="description" content="Glow is a free iPhone app that shows makeup, skincare and accessories deals from Australian beauty stores, biggest discount first, with price-drop alerts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#17151A; --muted:#6B6570; --surface:#F6F4F2; --line:#ECE8E4; --accent:#5B3FD6; --deal:#C7254E; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, sans-serif; color: var(--ink); background:#fff; line-height:1.55; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 20px 0; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+  .logo { font-family:'Space Grotesk', sans-serif; font-weight:700; font-size:26px; text-decoration:none; color:var(--ink); }
+  .logo span { color: var(--accent); }
+  nav a { margin-left:20px; color:var(--muted); text-decoration:none; font-weight:500; font-size:15px; }
+  nav a:hover { color: var(--ink); }
+  .hero { padding: 48px 0 32px; display:grid; grid-template-columns: 1.1fr 1fr; gap:48px; align-items:center; }
+  h1 { font-family:'Space Grotesk', sans-serif; font-size: clamp(36px, 5vw, 56px); line-height:1.05; margin:0 0 18px; letter-spacing:-1px; }
+  .lead { font-size: 19px; color:#3D3842; margin:0 0 26px; max-width: 34em; }
+  .badge { display:inline-block; padding:8px 14px; border-radius:999px; background:#F1EEFF; color:var(--accent); font-weight:600; font-size:14px; margin-bottom:20px; }
+  .cta { display:inline-block; padding:15px 24px; border-radius:14px; background:var(--ink); color:#fff; text-decoration:none; font-weight:700; }
+  .phones { display:flex; gap:16px; justify-content:center; }
+  .phones img { width: 46%; max-width: 240px; border-radius: 28px; border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(23,21,26,.12); }
+  .phones img:nth-child(2) { margin-top: 48px; }
+  section { padding: 56px 0; }
+  h2 { font-family:'Space Grotesk', sans-serif; font-size: 32px; margin:0 0 10px; letter-spacing:-.5px; }
+  .sub { color: var(--muted); margin: 0 0 32px; font-size:17px; }
+  .grid { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:20px; }
+  .card { padding:24px; border-radius:20px; background: var(--surface); }
+  .card h3 { margin:0 0 6px; font-size:18px; }
+  .card p { margin:0; color:#3D3842; }
+  .shots { display:grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap:18px; }
+  .shots figure { margin:0; }
+  .shots img { width:100%; border-radius:22px; border:1px solid var(--line); }
+  .shots figcaption { text-align:center; font-weight:600; margin-top:10px; font-size:15px; }
+  .stores { display:flex; flex-wrap:wrap; gap:10px; }
+  .stores span { padding:10px 16px; border-radius:12px; border:1px solid var(--line); font-weight:600; }
+  .honest { border-radius: 24px; padding: 32px; background: #FFF8EC; }
+  .honest ul { margin: 12px 0 0; padding-left: 20px; }
+  .honest li { margin: 6px 0; }
+  .partners { border-radius:24px; padding:32px; background: var(--ink); color:#fff; }
+  .partners p { color:#D9D4DE; max-width: 46em; }
+  .partners a { color:#fff; font-weight:700; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size:14px; border-top:1px solid var(--line); margin-top: 24px; }
+  footer a { color: var(--muted); margin-right: 18px; }
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 32px; }
+    .grid { grid-template-columns: 1fr; }
+    .shots { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    nav a { margin: 0 16px 0 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="./">Glow<span>.</span></a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#stores">Categories</a>
+      <a href="#partners">Partners</a>
+      <a href="support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <span class="badge">iPhone app · now in TestFlight testing</span>
+      <h1>Beauty deals from Australian stores. Biggest discount first.</h1>
+      <p class="lead">Glow compares makeup, skincare, bags and jewellery prices across top Australian beauty stores. Save what you love and get an alert when the price drops.</p>
+      <a class="cta" href="#features">See how it works</a>
+    </div>
+    <div class="phones">
+      <img src="img/deals.jpg" alt="Glow deals screen showing products sorted by biggest discount">
+      <img src="img/swipe.jpg" alt="Glow swipe screen with one product card">
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Made for quick, smart shopping</h2>
+      <p class="sub">Free. No ads. No sign-up.</p>
+      <div class="grid">
+        <div class="card"><h3>Biggest discount first</h3><p>Every list starts with the best deal, so shoppers see real savings straight away.</p></div>
+        <div class="card"><h3>Swipe deals</h3><p>Swipe right to save, left to skip. A fun way to find new products.</p></div>
+        <div class="card"><h3>Price-drop alerts</h3><p>Save a product and get a notification when it gets cheaper.</p></div>
+        <div class="card"><h3>Compare stores</h3><p>See the price at each store and the price history for the last 8 weeks.</p></div>
+        <div class="card"><h3>Straight to the store</h3><p>Every Buy button opens the store's own website to finish the purchase.</p></div>
+        <div class="card"><h3>Private by design</h3><p>No account, no email, no name. Saved items stay on the phone.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>App preview</h2>
+      <p class="sub">Screens from the test version of the app.</p>
+      <div class="shots">
+        <figure><img src="img/deals.jpg" alt="Deals screen"><figcaption>Deals</figcaption></figure>
+        <figure><img src="img/swipe.jpg" alt="Swipe screen"><figcaption>Swipe</figcaption></figure>
+        <figure><img src="img/product.jpg" alt="Product screen with price history"><figcaption>Compare &amp; history</figcaption></figure>
+        <figure><img src="img/alerts.jpg" alt="Price-drop alerts screen"><figcaption>Price-drop alerts</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="stores">
+    <div class="wrap">
+      <h2>Categories</h2>
+      <p class="sub">We are adding Australian beauty stores now, one partner at a time.</p>
+      <div class="stores">
+        <span>Makeup</span><span>Skincare</span><span>Fragrance</span><span>Bags</span><span>Jewellery</span><span>Accessories</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap honest">
+      <h2>Honest with shoppers</h2>
+      <ul>
+        <li>Before opening a store, Glow asks the shopper to double-check the price on the store's website, because prices change often.</li>
+        <li>We only show official prices and official discount codes from our partners. We never post unauthorised coupon codes.</li>
+        <li>We clearly tell shoppers that we may earn a commission when they buy. It costs them nothing extra.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="partners">
+    <div class="wrap partners">
+      <h2>For brands and stores</h2>
+      <p>Glow sends ready-to-buy shoppers straight to your website. We work through affiliate networks and use your official product feeds, prices and promotions. To work with us, email <a href="mailto:affbrar@gmail.com?subject=Glow%20partnership">affbrar@gmail.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="privacy/">Privacy</a>
+    <a href="support/">Support</a>
+    <span>© 2026 Apps by Joga · Australia</span>
+  </div>
+</footer>
+</body>
+</html>
