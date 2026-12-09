@@ -24,5 +24,5 @@ If an app already has a privacy page somewhere else, use `template/redirect.html
 ## Swipe Tap Deals content
 
 - Live catalog for the app (prices, guides, affiliate links): `glow/api/catalog-v1.json`
-- Share pages: `t/<slug>/` — rebuild after editing the catalog: `python3 tools/build_share_pages.py`
+- Share pages: switched off for now. To turn on later: `python3 tools/build_share_pages.py` (makes `t/<slug>/`)
 - App links: `.well-known/apple-app-site-association` (replace TEAMID with the Apple Team ID) and `.well-known/assetlinks.json` (Android, later)
