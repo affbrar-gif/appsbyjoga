@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.inablu.glowdeals"],
+        "components": [{ "/": "/t/*", "comment": "Swipe Tap Deals guides" }]
+      }
+    ]
+  }
+}

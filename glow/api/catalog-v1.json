@@ -1,0 +1,707 @@
+{
+ "schemaVersion": 1,
+ "demo": true,
+ "updatedAt": "2026-12-09T00:00:00Z",
+ "refreshMinutes": 30,
+ "shareBase": "https://demobyjoga.online/t/",
+ "note": "DEMO DATA. Prices are examples. Later the server rewrites this file with real feed prices.",
+ "stores": [
+  {
+   "id": "adore",
+   "name": "Adore Beauty",
+   "homeUrl": "https://www.adorebeauty.com.au",
+   "network": "Partnerize",
+   "linkTemplate": "{url}",
+   "approved": false
+  },
+  {
+   "id": "sephora",
+   "name": "Sephora",
+   "homeUrl": "https://www.sephora.com.au",
+   "network": "Impact",
+   "linkTemplate": "{url}",
+   "approved": false
+  },
+  {
+   "id": "lookfantastic",
+   "name": "Lookfantastic",
+   "homeUrl": "https://au.lookfantastic.com",
+   "network": "Awin",
+   "linkTemplate": "{url}",
+   "approved": false
+  },
+  {
+   "id": "freshbeauty",
+   "name": "Fresh Beauty Co.",
+   "homeUrl": "https://www.freshbeautyco.com.au",
+   "network": "Commission Factory",
+   "linkTemplate": "{url}",
+   "approved": false
+  },
+  {
+   "id": "beautyamora",
+   "name": "Beauty Amora",
+   "homeUrl": "https://www.beautyamora.com.au",
+   "network": "Commission Factory",
+   "linkTemplate": "{url}",
+   "approved": false
+  }
+ ],
+ "products": [
+  {
+   "id": "p1",
+   "gtin": "9300000000011",
+   "emoji": "💄",
+   "name": "Velvet Matte Lipstick",
+   "category": "Makeup",
+   "offers": [
+    {
+     "store": "adore",
+     "price": 14.5,
+     "wasPrice": 28,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    },
+    {
+     "store": "sephora",
+     "price": 19,
+     "wasPrice": 28,
+     "inStock": true,
+     "url": "https://www.sephora.com.au"
+    },
+    {
+     "store": "lookfantastic",
+     "price": 21.95,
+     "wasPrice": 28,
+     "inStock": true,
+     "url": "https://au.lookfantastic.com"
+    },
+    {
+     "store": "freshbeauty",
+     "price": 24,
+     "wasPrice": 28,
+     "inStock": true,
+     "url": "https://www.freshbeautyco.com.au"
+    }
+   ],
+   "history": [
+    28,
+    28,
+    25,
+    28,
+    22,
+    24,
+    19,
+    14.5
+   ]
+  },
+  {
+   "id": "p2",
+   "gtin": "9300000000028",
+   "emoji": "🧴",
+   "name": "Hydrating Face Serum 30ml",
+   "category": "Skincare",
+   "offers": [
+    {
+     "store": "lookfantastic",
+     "price": 39,
+     "wasPrice": 65,
+     "inStock": true,
+     "url": "https://au.lookfantastic.com"
+    },
+    {
+     "store": "adore",
+     "price": 45,
+     "wasPrice": 65,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    },
+    {
+     "store": "sephora",
+     "price": 52,
+     "wasPrice": 65,
+     "inStock": true,
+     "url": "https://www.sephora.com.au"
+    }
+   ],
+   "history": [
+    65,
+    65,
+    59,
+    52,
+    52,
+    45,
+    45,
+    39
+   ]
+  },
+  {
+   "id": "p3",
+   "gtin": "9300000000035",
+   "emoji": "👜",
+   "name": "Mini Crossbody Bag",
+   "category": "Bags",
+   "offers": [
+    {
+     "store": "freshbeauty",
+     "price": 59,
+     "wasPrice": 89,
+     "inStock": true,
+     "url": "https://www.freshbeautyco.com.au"
+    }
+   ],
+   "history": [
+    89,
+    89,
+    89,
+    79,
+    79,
+    69,
+    59,
+    59
+   ]
+  },
+  {
+   "id": "p4",
+   "gtin": "9300000000042",
+   "emoji": "💅",
+   "name": "Gel Nail Colour Set",
+   "category": "Makeup",
+   "offers": [
+    {
+     "store": "sephora",
+     "price": 22,
+     "wasPrice": 32,
+     "inStock": true,
+     "url": "https://www.sephora.com.au"
+    },
+    {
+     "store": "adore",
+     "price": 25,
+     "wasPrice": 32,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    }
+   ],
+   "history": [
+    32,
+    32,
+    29,
+    32,
+    27,
+    25,
+    25,
+    22
+   ]
+  },
+  {
+   "id": "p5",
+   "gtin": "9300000000059",
+   "emoji": "💍",
+   "name": "Gold Stacking Ring",
+   "category": "Jewellery",
+   "offers": [
+    {
+     "store": "beautyamora",
+     "price": 27,
+     "wasPrice": 45,
+     "inStock": true,
+     "url": "https://www.beautyamora.com.au"
+    }
+   ],
+   "history": [
+    45,
+    45,
+    39,
+    39,
+    32,
+    27,
+    27,
+    27
+   ]
+  },
+  {
+   "id": "p6",
+   "gtin": "9300000000066",
+   "emoji": "🌸",
+   "name": "Floral Eau de Parfum 50ml",
+   "category": "Fragrance",
+   "offers": [
+    {
+     "store": "sephora",
+     "price": 84,
+     "wasPrice": 120,
+     "inStock": true,
+     "url": "https://www.sephora.com.au"
+    },
+    {
+     "store": "adore",
+     "price": 89,
+     "wasPrice": 120,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    },
+    {
+     "store": "freshbeauty",
+     "price": 92,
+     "wasPrice": 120,
+     "inStock": true,
+     "url": "https://www.freshbeautyco.com.au"
+    }
+   ],
+   "history": [
+    120,
+    120,
+    110,
+    99,
+    99,
+    92,
+    89,
+    84
+   ]
+  },
+  {
+   "id": "p7",
+   "gtin": "9300000000073",
+   "emoji": "🕶️",
+   "name": "Oversized Sunglasses",
+   "category": "Bags",
+   "offers": [
+    {
+     "store": "freshbeauty",
+     "price": 45,
+     "wasPrice": 60,
+     "inStock": true,
+     "url": "https://www.freshbeautyco.com.au"
+    }
+   ],
+   "history": [
+    60,
+    60,
+    60,
+    55,
+    55,
+    50,
+    45,
+    45
+   ]
+  },
+  {
+   "id": "p8",
+   "gtin": "9300000000080",
+   "emoji": "🧼",
+   "name": "Gentle Foam Cleanser",
+   "category": "Skincare",
+   "offers": [
+    {
+     "store": "beautyamora",
+     "price": 19,
+     "wasPrice": 24,
+     "inStock": true,
+     "url": "https://www.beautyamora.com.au"
+    },
+    {
+     "store": "lookfantastic",
+     "price": 21,
+     "wasPrice": 24,
+     "inStock": true,
+     "url": "https://au.lookfantastic.com"
+    }
+   ],
+   "history": [
+    24,
+    24,
+    24,
+    22,
+    22,
+    21,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "p9",
+   "gtin": "9300000000097",
+   "emoji": "👛",
+   "name": "Quilted Card Purse",
+   "category": "Bags",
+   "offers": [
+    {
+     "store": "freshbeauty",
+     "price": 35,
+     "wasPrice": 49,
+     "inStock": true,
+     "url": "https://www.freshbeautyco.com.au"
+    }
+   ],
+   "history": [
+    49,
+    49,
+    45,
+    45,
+    39,
+    35,
+    35,
+    35
+   ]
+  },
+  {
+   "id": "p10",
+   "gtin": "9300000000103",
+   "emoji": "🪞",
+   "name": "LED Travel Mirror",
+   "category": "Makeup",
+   "offers": [
+    {
+     "store": "sephora",
+     "price": 42,
+     "wasPrice": 55,
+     "inStock": true,
+     "url": "https://www.sephora.com.au"
+    },
+    {
+     "store": "adore",
+     "price": 44,
+     "wasPrice": 55,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    }
+   ],
+   "history": [
+    55,
+    55,
+    52,
+    49,
+    49,
+    49,
+    45,
+    42
+   ]
+  },
+  {
+   "id": "p11",
+   "gtin": "9300000000110",
+   "emoji": "✨",
+   "name": "Glow Highlighter Palette",
+   "category": "Makeup",
+   "offers": [
+    {
+     "store": "adore",
+     "price": 24,
+     "wasPrice": 40,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    },
+    {
+     "store": "sephora",
+     "price": 26,
+     "wasPrice": 40,
+     "inStock": false,
+     "url": "https://www.sephora.com.au"
+    }
+   ],
+   "history": [
+    40,
+    40,
+    36,
+    36,
+    30,
+    30,
+    26,
+    24
+   ]
+  },
+  {
+   "id": "p12",
+   "gtin": "9300000000127",
+   "emoji": "💎",
+   "name": "Crystal Drop Earrings",
+   "category": "Jewellery",
+   "offers": [
+    {
+     "store": "beautyamora",
+     "price": 29,
+     "wasPrice": 58,
+     "inStock": true,
+     "url": "https://www.beautyamora.com.au"
+    }
+   ],
+   "history": [
+    58,
+    58,
+    49,
+    49,
+    42,
+    35,
+    32,
+    29
+   ]
+  },
+  {
+   "id": "p13",
+   "gtin": "9300000000134",
+   "emoji": "💋",
+   "name": "Juicy Shine Lip Gloss",
+   "category": "Makeup",
+   "offers": [
+    {
+     "store": "sephora",
+     "price": 18,
+     "wasPrice": 26,
+     "inStock": true,
+     "url": "https://www.sephora.com.au"
+    },
+    {
+     "store": "adore",
+     "price": 19.5,
+     "wasPrice": 26,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    }
+   ],
+   "history": [
+    26,
+    26,
+    24,
+    24,
+    22,
+    22,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "p14",
+   "gtin": "9300000000141",
+   "emoji": "🍑",
+   "name": "Peach Glaze Lip Oil",
+   "category": "Makeup",
+   "offers": [
+    {
+     "store": "lookfantastic",
+     "price": 21,
+     "wasPrice": 32,
+     "inStock": true,
+     "url": "https://au.lookfantastic.com"
+    },
+    {
+     "store": "adore",
+     "price": 24,
+     "wasPrice": 32,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    }
+   ],
+   "history": [
+    32,
+    32,
+    32,
+    28,
+    28,
+    25,
+    24,
+    21
+   ]
+  },
+  {
+   "id": "p15",
+   "gtin": "9300000000158",
+   "emoji": "🫧",
+   "name": "Clear Plump Gloss",
+   "category": "Makeup",
+   "offers": [
+    {
+     "store": "beautyamora",
+     "price": 16,
+     "wasPrice": 25,
+     "inStock": true,
+     "url": "https://www.beautyamora.com.au"
+    }
+   ],
+   "history": [
+    25,
+    25,
+    22,
+    22,
+    20,
+    18,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "p16",
+   "gtin": "9300000000165",
+   "emoji": "☀️",
+   "name": "SPF 50+ Face Sunscreen 50ml",
+   "category": "Skincare",
+   "offers": [
+    {
+     "store": "adore",
+     "price": 29,
+     "wasPrice": 39,
+     "inStock": true,
+     "url": "https://www.adorebeauty.com.au"
+    },
+    {
+     "store": "lookfantastic",
+     "price": 31,
+     "wasPrice": 39,
+     "inStock": true,
+     "url": "https://au.lookfantastic.com"
+    }
+   ],
+   "history": [
+    39,
+    39,
+    39,
+    35,
+    35,
+    33,
+    31,
+    29
+   ]
+  }
+ ],
+ "guides": [
+  {
+   "slug": "summer-lip-gloss",
+   "title": "Best lip gloss for summer",
+   "subtitle": "Shiny, juicy and on sale",
+   "emoji": "💋",
+   "coverColors": [
+    "#FF7AB6",
+    "#C13FD1"
+   ],
+   "category": "Makeup",
+   "readMins": 1,
+   "intro": "Summer lips need shine that lasts through the heat. These glosses and oils feel light, look juicy, and are all on sale right now.",
+   "items": [
+    {
+     "productId": "p13",
+     "note": "Super shiny and not sticky. Our top pick for everyday wear."
+    },
+    {
+     "productId": "p14",
+     "note": "A soft peach tint with a nourishing oil. Great for dry lips."
+    },
+    {
+     "productId": "p15",
+     "note": "Clear gloss with a little plump. Wear it alone or over lipstick."
+    },
+    {
+     "productId": "p1",
+     "note": "Want colour too? This matte lipstick looks great with gloss on top."
+    }
+   ],
+   "publishedAt": "2026-12-09"
+  },
+  {
+   "slug": "glow-skin-under-40",
+   "title": "Glowing skin under $40",
+   "subtitle": "Easy steps, small prices",
+   "emoji": "🧴",
+   "coverColors": [
+    "#FFB88C",
+    "#E8577C"
+   ],
+   "category": "Skincare",
+   "readMins": 1,
+   "intro": "You don't need a big budget for a healthy glow. Cleanse, hydrate, protect and add a little shine, all for under $40 each.",
+   "items": [
+    {
+     "productId": "p8",
+     "note": "Gentle enough for every day. Step one for clean, calm skin."
+    },
+    {
+     "productId": "p2",
+     "note": "Light serum that keeps skin soft and plump all day."
+    },
+    {
+     "productId": "p16",
+     "note": "SPF 50+ that sits well under makeup. Never skip it in summer."
+    },
+    {
+     "productId": "p11",
+     "note": "A touch on the cheekbones for that summer glow."
+    }
+   ],
+   "publishedAt": "2026-12-09"
+  },
+  {
+   "slug": "gifts-she-will-love",
+   "title": "Christmas gifts she will love",
+   "subtitle": "Pretty picks for every budget",
+   "emoji": "🎁",
+   "coverColors": [
+    "#B24BF3",
+    "#5B2BD6"
+   ],
+   "category": "Gifts",
+   "readMins": 1,
+   "intro": "Short on time? These gifts look special, are easy to wrap, and are all at their lowest price this season.",
+   "items": [
+    {
+     "productId": "p12",
+     "note": "Sparkly and elegant. Perfect for Christmas parties."
+    },
+    {
+     "productId": "p6",
+     "note": "A soft floral scent she can wear every day."
+    },
+    {
+     "productId": "p5",
+     "note": "Simple gold ring that goes with everything."
+    },
+    {
+     "productId": "p9",
+     "note": "Small, smart and useful. A gift she'll use daily."
+    },
+    {
+     "productId": "p3",
+     "note": "The bag that fits a phone, keys and lip gloss."
+    }
+   ],
+   "publishedAt": "2026-12-09"
+  },
+  {
+   "slug": "beach-bag-essentials",
+   "title": "Beach bag essentials",
+   "subtitle": "Pack light, look great",
+   "emoji": "🏖️",
+   "coverColors": [
+    "#4FC3F7",
+    "#5B6BE6"
+   ],
+   "category": "Accessories",
+   "readMins": 1,
+   "intro": "Heading to the beach? These small things make a big difference, from sun safety to a little shine.",
+   "items": [
+    {
+     "productId": "p16",
+     "note": "Protect your face first. Light and non-greasy."
+    },
+    {
+     "productId": "p7",
+     "note": "Big frames, big style, big savings."
+    },
+    {
+     "productId": "p14",
+     "note": "Keeps lips soft in the sun and salt water."
+    },
+    {
+     "productId": "p3",
+     "note": "Hands-free and just the right size."
+    }
+   ],
+   "publishedAt": "2026-12-09"
+  }
+ ],
+ "demoFavourites": {
+  "p1": 19,
+  "p2": 45,
+  "p5": 27,
+  "p9": 35,
+  "p10": 49
+ }
+}
