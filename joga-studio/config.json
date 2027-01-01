@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "banner": "",
+  "flags": { "noteEditor": true, "live": true, "stacks": true, "tuneStyles": true, "repair": true, "models": true },
+  "tuneStyles": [],
+  "effects": [],
+  "models": []
+}
